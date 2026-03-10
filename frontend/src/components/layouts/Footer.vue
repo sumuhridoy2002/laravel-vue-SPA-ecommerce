@@ -67,7 +67,7 @@ const { settings } = defineProps(['settings'])
                 <p class="mb-md-0 text-center text-md-left text-dark">
                     &copy;
                     <a class="text-dark font-weight-semi-bold" href="#">{{ settings.name }}</a>. All Rights Reserved. Designed by
-                    <a class="text-dark font-weight-semi-bold" href="https://www.facebook.com/fb.Amirul">DevAmirul</a>
+                    <a class="text-dark font-weight-semi-bold" href="https://sumuhridoy2002.github.io/sumuhridoy2002">Ali Azgor Hridoy</a>
                 </p>
             </div>
             <div class="col-md-2 px-xl-0 text-center text-md-right">
